@@ -1,5 +1,4 @@
-
-<img width="5968" height="6727" alt="DiagramaUML" src="https://github.com/user-attachments/assets/461f4369-d557-43d7-9b9b-1c55b3a3f7fe" />
-<img width="5972" height="2562" alt="Domini3" src="https://github.com/user-attachments/assets/16e3977d-37e9-43ae-abcd-962c629a0e9a" />
-<img width="4990" height="2213" alt="Arquitectura2" src="https://github.com/user-attachments/assets/07ed018b-5b30-4ad9-8fbe-1af973f8c316" />
-<img width="2249" height="2372" alt="Dominio2" src="https://github.com/user-attachments/assets/5dc75480-dee2-4dc3-b8e2-ef3fdda49822" />
+<img width="1000" height="1000" alt="Dominio2" src="https://github.com/user-attachments/assets/e5bd7b3c-167f-4c99-97ef-1243a5a447e3" />
+<img width="1000" height="1000" alt="Arquitectura2" src="https://github.com/user-attachments/assets/a391098a-2815-4846-a6a6-b813364cdba3" />
+<img width="1000" height="1000" alt="DiagramaUML" src="https://github.com/user-attachments/assets/36a6549a-2ba8-4bc5-9be1-89d9b3873607" />
+<img width="1000" height="1000" alt="Domini3" src="https://github.com/user-attachments/assets/202a8bb8-c238-4e94-acb2-4dccf81b6310" />
